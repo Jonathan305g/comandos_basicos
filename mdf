@@ -1,0 +1,97 @@
+[33mcommit 142f4fc2195b4a98dad7f1247b13826fbe8d1bb1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Apr 1 18:36:24 2026 -0500
+
+    Se agrego servicios
+
+[33mcommit ee15335d80e5f5a9222007bb2d70492950428898[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Apr 1 18:35:44 2026 -0500
+
+    Se agregaron imagenes
+
+[33mcommit 6da8e5a6f5cea47096b7e4207015b7e973785de2[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Apr 1 18:34:54 2026 -0500
+
+    Se agrego informacion
+
+[33mcommit a27c17b7b8c8dcd8db02e0e0bfac8f4e8e2d8624[m[33m ([m[1;31morigin/main[m[33m)[m
+Merge: 33522ad 1554162
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Apr 1 17:53:16 2026 -0500
+
+    Merge branch 'main' of https://github.com/Sandrofer/comandos_basicos
+
+[33mcommit 33522ad85783c9b91abfc939fa225d18c3fad5ad[m
+Merge: 1bcbbef 3229e97
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Apr 1 17:52:30 2026 -0500
+
+    Merge branch 'develop'
+
+[33mcommit 155416213db3a928fed7d76ea50444d9b8bc9be7[m
+Author: Sandrofer <ferdex24@gmail.com>
+Date:   Wed Apr 1 17:50:17 2026 -0500
+
+    Se agrego el Readme
+
+[33mcommit 1bcbbef837ce2df28465723e622ff932cd9e5b42[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 18:54:39 2026 -0500
+
+    Se modifico las diapos
+
+[33mcommit 3229e97c7d546b349d49074d36c4e1dd40cc0ede[m[33m ([m[1;32mdevelop[m[33m)[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 18:50:31 2026 -0500
+
+    Se modifico las diapositivas
+
+[33mcommit 6026bd5314658c7f074635ee6bdadd37abfb7244[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 18:35:41 2026 -0500
+
+    Prueba eliminado
+
+[33mcommit 4cc39412c432b0735da13cc3b0026767a575ee06[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 17:56:19 2026 -0500
+
+     Elimina el archivo example.env de staging
+
+[33mcommit 363644e3389d53f67872ef2e63758932afd3ee56[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 17:44:47 2026 -0500
+
+     Agrega modificacion en .gitignote
+
+[33mcommit c83317d988daa7c29099bd44efccbed24f9e37b5[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 17:40:06 2026 -0500
+
+    Agrega archivo del enterno. env
+
+[33mcommit ecd4b6c91e8da8026b903e01245ebde0a2b4be79[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 25 17:25:52 2026 -0500
+
+    Agrega el archivo gitignore con access
+
+[33mcommit eda43d908fd038fc2b2aebc2e906e1590fa8c56a[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 18 19:48:24 2026 -0500
+
+    Modifica el nombre de la instituacion en index.html
+
+[33mcommit 7a5f816e3208b82a0f7bb1616e8fd20fca5eda27[m[33m ([m[1;33mtag: [m[1;33mv1.0.0[m[33m)[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 18 19:01:47 2026 -0500
+
+    Modifica el menu con componentes en español
+
+[33mcommit a43242c3bdf5817087378e333143cb382362f09d[m[33m ([m[1;33mtag: [m[1;33mv1.0.0-alpha[m[33m, [m[1;32mindex[m[33m)[m
+Author: ferdex <ferdex24@gmail.com>
+Date:   Wed Mar 18 18:53:19 2026 -0500
+
+    Agrega archivos CSS y JS de la APP
